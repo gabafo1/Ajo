@@ -1,6 +1,3 @@
-Here’s a complete rewrite you can drop into `README.md`:
-
-```markdown
 # Balajo (Alajo)
 
 **Digital Ajo / Esusu savings circles — transparent, automated, and secure.**
